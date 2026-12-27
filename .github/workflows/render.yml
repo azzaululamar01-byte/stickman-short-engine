@@ -1,0 +1,120 @@
+name: Render Stickman Short (Remotion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_path:
+        description: "Path JSON episode (contoh: episodes/ep01_contoh.json)"
+        required: true
+        default: "episodes/ep01_contoh.json"
+      make_contact_sheet:
+        description: "Buat preview contact sheet 4 frame"
+        required: false
+        default: true
+        type: boolean
+  push:
+    paths:
+      - "episodes/*.json"
+      - "public/audio/*.mp3"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Chromium system dependencies & FFmpeg
+        run: |
+          sudo apt-get update -qq
+          ASOUND_PKG=$(apt-cache show libasound2t64 >/dev/null 2>&1 && echo libasound2t64 || echo libasound2)
+          sudo apt-get install -y --no-install-recommends \
+            ffmpeg \
+            fonts-liberation \
+            fonts-noto-color-emoji \
+            libnss3 \
+            libatk1.0-0 \
+            libatk-bridge2.0-0 \
+            libcups2 \
+            libdrm2 \
+            libxkbcommon0 \
+            libxcomposite1 \
+            libxdamage1 \
+            libxfixes3 \
+            libxrandr2 \
+            libgbm1 \
+            libpango-1.0-0 \
+            libcairo2 \
+            "$ASOUND_PKG"
+
+      - name: Install npm packages
+        run: npm install --no-audit --no-fund
+
+      - name: Typecheck TypeScript
+        run: npm run typecheck
+
+      - name: Determine episode JSON file
+        id: meta
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            EP="${{ github.event.inputs.episode_path }}"
+          else
+            EP=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*.json' 2>/dev/null | head -n 1 || true)
+            if [ -z "$EP" ]; then
+              EP=$(ls -1t episodes/*.json | head -n 1)
+            fi
+          fi
+          echo "episode_path=$EP" >> "$GITHUB_OUTPUT"
+          BASENAME=$(basename "$EP" .json)
+          echo "basename=$BASENAME" >> "$GITHUB_OUTPUT"
+          echo "Rendering episode: $EP"
+          node -e "const fs=require('fs'); const d=JSON.parse(fs.readFileSync(process.argv[1],'utf8')); if(d.durationSec>60){console.error('WARNING: Durasi > 60 detik ('+d.durationSec+'s)!');} if(d.audioFile && !fs.existsSync('public/'+d.audioFile)){console.error('ERROR: public/'+d.audioFile+' belum ada!'); process.exit(1);}" "$EP"
+
+      - name: Ensure Remotion Headless Browser
+        run: npx remotion browser ensure
+
+      - name: Build Contact Sheet (4 keyframes)
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.make_contact_sheet == true
+        run: |
+          mkdir -p out/stills
+          EP="${{ steps.meta.outputs.episode_path }}"
+          TOTAL=$(node -e "const d=JSON.parse(require('fs').readFileSync(process.argv[1],'utf8')); console.log(Math.max(30, Math.ceil((d.durationSec||48)*(d.fps||30))));" "$EP")
+          F1=15
+          F2=$(( TOTAL / 3 ))
+          F3=$(( TOTAL * 2 / 3 ))
+          F4=$(( TOTAL - 20 ))
+          npx remotion still src/index.ts StickmanShort out/stills/f1.jpg --props="$EP" --frame=$F1 --scale=0.5
+          npx remotion still src/index.ts StickmanShort out/stills/f2.jpg --props="$EP" --frame=$F2 --scale=0.5
+          npx remotion still src/index.ts StickmanShort out/stills/f3.jpg --props="$EP" --frame=$F3 --scale=0.5
+          npx remotion still src/index.ts StickmanShort out/stills/f4.jpg --props="$EP" --frame=$F4 --scale=0.5
+          ffmpeg -y -i out/stills/f1.jpg -i out/stills/f2.jpg -i out/stills/f3.jpg -i out/stills/f4.jpg \
+            -filter_complex "[0:v][1:v]hstack=inputs=2[top];[2:v][3:v]hstack=inputs=2[bot];[top][bot]vstack=inputs=2" \
+            "out/${{ steps.meta.outputs.basename }}_contact_sheet.jpg"
+
+      - name: Render Final MP4 (1080x1920 30fps)
+        run: |
+          npx remotion render src/index.ts StickmanShort \
+            "out/${{ steps.meta.outputs.basename }}.mp4" \
+            --props="${{ steps.meta.outputs.episode_path }}" \
+            --codec=h264 \
+            --pixel-format=yuv420p \
+            --crf=22
+
+      - name: Upload Artifacts (MP4 + Contact Sheet)
+        uses: actions/upload-artifact@v4
+        with:
+          name: stickman-${{ steps.meta.outputs.basename }}
+          path: |
+            out/${{ steps.meta.outputs.basename }}.mp4
+            out/${{ steps.meta.outputs.basename }}_contact_sheet.jpg
+          if-no-files-found: warn
+          retention-days: 14
