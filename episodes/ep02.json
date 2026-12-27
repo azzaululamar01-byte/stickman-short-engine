@@ -10,7 +10,7 @@
     {
       "id": 1,
       "start": 0.0,
-      "end": 5.16,
+      "end": 5.14,
       "badge": "KIAMAT KECIL",
       "narration": "Hape gua sisa satu persen, otak gua langsung teriak, kiamat!",
       "palette": "dark",
@@ -28,8 +28,8 @@
     },
     {
       "id": 2,
-      "start": 5.16,
-      "end": 7.94,
+      "start": 5.14,
+      "end": 8.34,
       "badge": "NIAT SUCI",
       "narration": "Padahal gua cuma mau ngecas lima menit sebelum tidur.",
       "palette": "cream",
@@ -47,7 +47,7 @@
     },
     {
       "id": 3,
-      "start": 7.94,
+      "start": 8.34,
       "end": 12.64,
       "badge": "OTAK BERSUARA",
       "narration": "Kata otak gua, kalau hape mati, alarm lu ikut almarhum.",
@@ -74,7 +74,7 @@
     {
       "id": 4,
       "start": 12.64,
-      "end": 16.02,
+      "end": 16.36,
       "badge": "KESIANGAN PARAH",
       "narration": "Lu bakal bangun jam dua belas, pas bos udah ngamuk.",
       "palette": "red",
@@ -99,8 +99,8 @@
     },
     {
       "id": 5,
-      "start": 16.02,
-      "end": 19.7,
+      "start": 16.36,
+      "end": 20.0,
       "badge": "JATUH MISKIN",
       "narration": "Dipecat, duit abis, terus lu jual hape buat makan mi.",
       "palette": "yellow",
@@ -118,8 +118,8 @@
     },
     {
       "id": 6,
-      "start": 19.7,
-      "end": 22.74,
+      "start": 20.0,
+      "end": 23.22,
       "badge": "MASA DEPAN",
       "narration": "Tanpa hape, lu gak bisa lamar kerja lagi, Raka!",
       "palette": "dark",
@@ -144,8 +144,8 @@
     },
     {
       "id": 7,
-      "start": 22.74,
-      "end": 25.46,
+      "start": 23.22,
+      "end": 25.84,
       "badge": "KARIER BARU",
       "narration": "Akhirnya lu jadi pawang nyamuk di pos ronda.",
       "palette": "mint",
@@ -163,8 +163,8 @@
     },
     {
       "id": 8,
-      "start": 25.46,
-      "end": 28.84,
+      "start": 25.84,
+      "end": 28.8,
       "badge": "GAGAL TOTAL",
       "narration": "Nyamuknya aja gak nurut, lu malah diangkat jadi menu tetap.",
       "palette": "cream",
@@ -182,8 +182,8 @@
     },
     {
       "id": 9,
-      "start": 28.84,
-      "end": 34.42,
+      "start": 28.8,
+      "end": 34.62,
       "badge": "MODE DARURAT",
       "narration": "Gua lompat nyari casan, gelap-gelapan, kelingking nabrak kaki kasur!",
       "palette": "red",
@@ -201,8 +201,8 @@
     },
     {
       "id": 10,
-      "start": 34.42,
-      "end": 37.7,
+      "start": 34.62,
+      "end": 37.98,
       "badge": "AMAN DONG",
       "narration": "Begitu nyolok, gua lega, terus tidur sambil senyum.",
       "palette": "blue",
@@ -220,8 +220,8 @@
     },
     {
       "id": 11,
-      "start": 37.7,
-      "end": 43.28,
+      "start": 37.98,
+      "end": 43.24,
       "badge": "PLOT TWIST",
       "narration": "Paginya hape mati total, ternyata kepala casannya gak gua colok ke tembok.",
       "palette": "yellow",
@@ -239,7 +239,7 @@
     },
     {
       "id": 12,
-      "start": 43.28,
+      "start": 43.24,
       "end": 47.88,
       "badge": "GILIRAN LU",
       "narration": "Untungnya hari Minggu. Skenario paling lebay otak lu apa? Tulis di komen!",
@@ -266,21 +266,21 @@
     {
       "word": "gua",
       "start": 0.26,
-      "end": 0.46
+      "end": 0.48
     },
     {
       "word": "sisa",
-      "start": 0.46,
+      "start": 0.48,
       "end": 0.72
     },
     {
       "word": "1%,",
       "start": 0.72,
-      "end": 1.4
+      "end": 1.54
     },
     {
       "word": "otak",
-      "start": 2.0,
+      "start": 2.04,
       "end": 2.28
     },
     {
@@ -294,18 +294,18 @@
       "end": 2.7
     },
     {
-      "word": "teriak",
+      "word": "teriak,",
       "start": 2.7,
-      "end": 3.1
+      "end": 3.08
     },
     {
-      "word": "Kiamat!",
-      "start": 3.1,
-      "end": 4.04
+      "word": "kiamat!",
+      "start": 3.44,
+      "end": 3.96
     },
     {
       "word": "Padahal",
-      "start": 5.16,
+      "start": 5.14,
       "end": 5.76
     },
     {
@@ -331,11 +331,11 @@
     {
       "word": "5",
       "start": 6.54,
-      "end": 6.78
+      "end": 6.8
     },
     {
       "word": "menit",
-      "start": 6.78,
+      "start": 6.8,
       "end": 7.16
     },
     {
@@ -346,11 +346,11 @@
     {
       "word": "tidur.",
       "start": 7.44,
-      "end": 7.94
+      "end": 7.96
     },
     {
       "word": "Kata",
-      "start": 7.94,
+      "start": 8.34,
       "end": 8.52
     },
     {
@@ -361,11 +361,11 @@
     {
       "word": "gua,",
       "start": 8.76,
-      "end": 9.08
+      "end": 9.06
     },
     {
       "word": "kalau",
-      "start": 9.48,
+      "start": 9.52,
       "end": 9.68
     },
     {
@@ -376,16 +376,16 @@
     {
       "word": "mati,",
       "start": 9.94,
-      "end": 10.44
+      "end": 10.42
     },
     {
       "word": "alarm",
-      "start": 10.66,
-      "end": 10.96
+      "start": 10.68,
+      "end": 10.92
     },
     {
       "word": "lu",
-      "start": 10.96,
+      "start": 10.92,
       "end": 11.16
     },
     {
@@ -396,7 +396,7 @@
     {
       "word": "almarhum.",
       "start": 11.4,
-      "end": 12.02
+      "end": 11.98
     },
     {
       "word": "Lu",
@@ -421,32 +421,32 @@
     {
       "word": "12,",
       "start": 13.9,
-      "end": 14.34
+      "end": 14.58
     },
     {
       "word": "pas",
-      "start": 14.34,
-      "end": 14.88
+      "start": 14.76,
+      "end": 14.92
     },
     {
       "word": "bos",
-      "start": 14.88,
-      "end": 15.14
+      "start": 14.92,
+      "end": 15.16
     },
     {
       "word": "udah",
-      "start": 15.14,
+      "start": 15.16,
       "end": 15.4
     },
     {
       "word": "ngamuk.",
       "start": 15.4,
-      "end": 16.02
+      "end": 16.0
     },
     {
       "word": "Dipecat,",
-      "start": 16.02,
-      "end": 16.9
+      "start": 16.36,
+      "end": 16.88
     },
     {
       "word": "duit",
@@ -456,21 +456,21 @@
     {
       "word": "abis,",
       "start": 17.36,
-      "end": 17.92
+      "end": 17.84
     },
     {
       "word": "terus",
-      "start": 18.12,
-      "end": 18.28
+      "start": 18.22,
+      "end": 18.34
     },
     {
       "word": "lu",
-      "start": 18.28,
-      "end": 18.46
+      "start": 18.34,
+      "end": 18.44
     },
     {
       "word": "jual",
-      "start": 18.46,
+      "start": 18.44,
       "end": 18.64
     },
     {
@@ -486,26 +486,26 @@
     {
       "word": "makan",
       "start": 19.2,
-      "end": 19.44
+      "end": 19.42
     },
     {
       "word": "mi.",
-      "start": 19.44,
-      "end": 19.7
+      "start": 19.42,
+      "end": 19.66
     },
     {
       "word": "Tanpa",
-      "start": 19.7,
-      "end": 20.32
+      "start": 20.0,
+      "end": 20.3
     },
     {
       "word": "hape,",
-      "start": 20.32,
-      "end": 20.78
+      "start": 20.3,
+      "end": 20.74
     },
     {
       "word": "lu",
-      "start": 21.04,
+      "start": 21.08,
       "end": 21.18
     },
     {
@@ -521,36 +521,36 @@
     {
       "word": "lamar",
       "start": 21.48,
-      "end": 21.68
+      "end": 21.76
     },
     {
       "word": "kerja",
-      "start": 21.68,
-      "end": 22.06
+      "start": 21.76,
+      "end": 22.04
     },
     {
       "word": "lagi,",
-      "start": 22.06,
+      "start": 22.04,
       "end": 22.4
     },
     {
       "word": "Raka!",
-      "start": 22.4,
-      "end": 22.74
+      "start": 22.52,
+      "end": 22.68
     },
     {
-      "word": "Akhirnya,",
-      "start": 22.74,
-      "end": 23.76
+      "word": "Akhirnya",
+      "start": 23.22,
+      "end": 23.74
     },
     {
       "word": "lu",
-      "start": 23.92,
-      "end": 24.0
+      "start": 23.74,
+      "end": 23.98
     },
     {
       "word": "jadi",
-      "start": 24.0,
+      "start": 23.98,
       "end": 24.14
     },
     {
@@ -576,11 +576,11 @@
     {
       "word": "ronda.",
       "start": 25.12,
-      "end": 25.46
+      "end": 25.44
     },
     {
       "word": "Nyamuknya",
-      "start": 25.46,
+      "start": 25.84,
       "end": 26.22
     },
     {
@@ -596,16 +596,16 @@
     {
       "word": "nurut,",
       "start": 26.52,
-      "end": 26.98
+      "end": 26.96
     },
     {
       "word": "lu",
-      "start": 27.2,
-      "end": 27.36
+      "start": 27.24,
+      "end": 27.34
     },
     {
       "word": "malah",
-      "start": 27.36,
+      "start": 27.34,
       "end": 27.56
     },
     {
@@ -621,16 +621,16 @@
     {
       "word": "menu",
       "start": 28.28,
-      "end": 28.54
+      "end": 28.46
     },
     {
       "word": "tetap.",
-      "start": 28.54,
-      "end": 28.84
+      "start": 28.46,
+      "end": 28.8
     },
     {
       "word": "Gua",
-      "start": 28.84,
+      "start": 28.8,
       "end": 29.36
     },
     {
@@ -651,37 +651,37 @@
     {
       "word": "gelap-gelapan,",
       "start": 30.82,
-      "end": 31.52
+      "end": 31.5
     },
     {
       "word": "kelingking",
-      "start": 31.86,
+      "start": 31.9,
       "end": 32.28
     },
     {
       "word": "nabrak",
       "start": 32.28,
-      "end": 32.68
+      "end": 32.7
     },
     {
       "word": "kaki",
-      "start": 32.68,
-      "end": 32.98
+      "start": 32.7,
+      "end": 32.97
     },
     {
       "word": "kasur!",
-      "start": 32.98,
+      "start": 32.97,
       "end": 33.32
     },
     {
       "word": "Begitu",
-      "start": 34.42,
-      "end": 34.62
+      "start": 34.62,
+      "end": 34.63
     },
     {
       "word": "nyolok,",
-      "start": 34.62,
-      "end": 35.18
+      "start": 34.63,
+      "end": 35.16
     },
     {
       "word": "gua",
@@ -691,32 +691,32 @@
     {
       "word": "lega,",
       "start": 35.52,
-      "end": 36.1
+      "end": 36.08
     },
     {
       "word": "terus",
-      "start": 36.26,
+      "start": 36.28,
       "end": 36.46
     },
     {
       "word": "tidur",
       "start": 36.46,
-      "end": 36.94
+      "end": 36.92
     },
     {
       "word": "sambil",
-      "start": 36.94,
+      "start": 36.92,
       "end": 37.24
     },
     {
       "word": "senyum.",
       "start": 37.24,
-      "end": 37.7
+      "end": 37.68
     },
     {
-      "word": "Paginya,",
-      "start": 37.7,
-      "end": 38.48
+      "word": "Paginya",
+      "start": 37.98,
+      "end": 38.5
     },
     {
       "word": "hape",
@@ -731,11 +731,11 @@
     {
       "word": "total,",
       "start": 39.28,
-      "end": 39.7
+      "end": 39.62
     },
     {
       "word": "ternyata",
-      "start": 39.7,
+      "start": 40.1,
       "end": 40.46
     },
     {
@@ -771,11 +771,11 @@
     {
       "word": "tembok.",
       "start": 41.86,
-      "end": 42.3
+      "end": 42.28
     },
     {
       "word": "Untungnya",
-      "start": 43.28,
+      "start": 43.24,
       "end": 43.82
     },
     {
@@ -786,16 +786,16 @@
     {
       "word": "Minggu.",
       "start": 44.0,
-      "end": 44.72
+      "end": 44.58
     },
     {
       "word": "Skenario",
-      "start": 44.72,
-      "end": 45.38
+      "start": 44.92,
+      "end": 45.4
     },
     {
       "word": "paling",
-      "start": 45.38,
+      "start": 45.4,
       "end": 45.6
     },
     {
@@ -820,7 +820,7 @@
     },
     {
       "word": "Tulis",
-      "start": 46.94,
+      "start": 46.92,
       "end": 47.16
     },
     {
