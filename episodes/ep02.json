@@ -3,7 +3,7 @@
   "episodeId": "ep02_baterai_satu_persen",
   "fps": 30,
   "durationSec": 48.18,
-  "audioFile": "audio/eps02 (1)_clean.mp3",
+  "audioFile": "audio/ep02.mp3",
   "enableSfx": true,
   "handle": "@rakangaco",
   "scenes": [
@@ -264,7 +264,7 @@
       "end": 0.26
     },
     {
-      "word": "gue",
+      "word": "gua",
       "start": 0.26,
       "end": 0.46
     },
@@ -274,22 +274,17 @@
       "end": 0.72
     },
     {
-      "word": "1",
+      "word": "1%,",
       "start": 0.72,
-      "end": 0.98
-    },
-    {
-      "word": "%",
-      "start": 0.98,
       "end": 1.4
     },
     {
-      "word": "Otak",
+      "word": "otak",
       "start": 2.0,
       "end": 2.28
     },
     {
-      "word": "gue",
+      "word": "gua",
       "start": 2.28,
       "end": 2.46
     },
@@ -309,17 +304,12 @@
       "end": 4.04
     },
     {
-      "word": "Hehehe,",
-      "start": 4.52,
-      "end": 5.02
-    },
-    {
-      "word": "padahal",
+      "word": "Padahal",
       "start": 5.16,
       "end": 5.76
     },
     {
-      "word": "gue",
+      "word": "gua",
       "start": 5.76,
       "end": 5.92
     },
@@ -354,7 +344,7 @@
       "end": 7.44
     },
     {
-      "word": "tidur",
+      "word": "tidur.",
       "start": 7.44,
       "end": 7.94
     },
@@ -369,7 +359,7 @@
       "end": 8.76
     },
     {
-      "word": "gue,",
+      "word": "gua,",
       "start": 8.76,
       "end": 9.08
     },
@@ -389,7 +379,7 @@
       "end": 10.44
     },
     {
-      "word": "alarem",
+      "word": "alarm",
       "start": 10.66,
       "end": 10.96
     },
@@ -404,7 +394,7 @@
       "end": 11.4
     },
     {
-      "word": "almarhum",
+      "word": "almarhum.",
       "start": 11.4,
       "end": 12.02
     },
@@ -429,7 +419,7 @@
       "end": 13.9
     },
     {
-      "word": "12",
+      "word": "12,",
       "start": 13.9,
       "end": 14.34
     },
@@ -449,7 +439,7 @@
       "end": 15.4
     },
     {
-      "word": "ngamuk",
+      "word": "ngamuk.",
       "start": 15.4,
       "end": 16.02
     },
@@ -499,7 +489,7 @@
       "end": 19.44
     },
     {
-      "word": "mi",
+      "word": "mi.",
       "start": 19.44,
       "end": 19.7
     },
@@ -529,7 +519,7 @@
       "end": 21.48
     },
     {
-      "word": "lama",
+      "word": "lamar",
       "start": 21.48,
       "end": 21.68
     },
@@ -539,12 +529,12 @@
       "end": 22.06
     },
     {
-      "word": "lagi",
+      "word": "lagi,",
       "start": 22.06,
       "end": 22.4
     },
     {
-      "word": "raka",
+      "word": "Raka!",
       "start": 22.4,
       "end": 22.74
     },
@@ -584,7 +574,7 @@
       "end": 25.12
     },
     {
-      "word": "ronda",
+      "word": "ronda.",
       "start": 25.12,
       "end": 25.46
     },
@@ -629,12 +619,17 @@
       "end": 28.28
     },
     {
-      "word": "menutetap",
+      "word": "menu",
       "start": 28.28,
+      "end": 28.54
+    },
+    {
+      "word": "tetap.",
+      "start": 28.54,
       "end": 28.84
     },
     {
-      "word": "Gue",
+      "word": "Gua",
       "start": 28.84,
       "end": 29.36
     },
@@ -654,13 +649,8 @@
       "end": 30.56
     },
     {
-      "word": "gelap",
+      "word": "gelap-gelapan,",
       "start": 30.82,
-      "end": 31.06
-    },
-    {
-      "word": "-gelapan,",
-      "start": 31.06,
       "end": 31.52
     },
     {
@@ -669,22 +659,22 @@
       "end": 32.28
     },
     {
-      "word": "na",
+      "word": "nabrak",
       "start": 32.28,
-      "end": 32.42
+      "end": 32.68
     },
     {
-      "word": "berakakikasur",
-      "start": 32.42,
+      "word": "kaki",
+      "start": 32.68,
+      "end": 32.98
+    },
+    {
+      "word": "kasur!",
+      "start": 32.98,
       "end": 33.32
     },
     {
-      "word": "Uf,",
-      "start": 33.32,
-      "end": 34.16
-    },
-    {
-      "word": "begitu",
+      "word": "Begitu",
       "start": 34.42,
       "end": 34.62
     },
@@ -694,7 +684,7 @@
       "end": 35.18
     },
     {
-      "word": "gue",
+      "word": "gua",
       "start": 35.3,
       "end": 35.52
     },
@@ -719,7 +709,7 @@
       "end": 37.24
     },
     {
-      "word": "senyum",
+      "word": "senyum.",
       "start": 37.24,
       "end": 37.7
     },
@@ -739,12 +729,12 @@
       "end": 39.28
     },
     {
-      "word": "total",
+      "word": "total,",
       "start": 39.28,
       "end": 39.7
     },
     {
-      "word": "Ternyata",
+      "word": "ternyata",
       "start": 39.7,
       "end": 40.46
     },
@@ -764,7 +754,7 @@
       "end": 41.34
     },
     {
-      "word": "gue",
+      "word": "gua",
       "start": 41.34,
       "end": 41.5
     },
@@ -779,17 +769,12 @@
       "end": 41.86
     },
     {
-      "word": "tembok",
+      "word": "tembok.",
       "start": 41.86,
       "end": 42.3
     },
     {
-      "word": "Hehehe,",
-      "start": 42.3,
-      "end": 43.08
-    },
-    {
-      "word": "untungnya",
+      "word": "Untungnya",
       "start": 43.28,
       "end": 43.82
     },
@@ -799,12 +784,12 @@
       "end": 44.0
     },
     {
-      "word": "minggu",
+      "word": "Minggu.",
       "start": 44.0,
       "end": 44.72
     },
     {
-      "word": "Sekenario",
+      "word": "Skenario",
       "start": 44.72,
       "end": 45.38
     },
@@ -844,7 +829,7 @@
       "end": 47.26
     },
     {
-      "word": "komen",
+      "word": "komen!",
       "start": 47.26,
       "end": 47.46
     }
