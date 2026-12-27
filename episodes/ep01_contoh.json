@@ -1,0 +1,218 @@
+{
+  "title": "Niat Minum Air Jam 2 Pagi",
+  "episodeId": "ep01_contoh",
+  "fps": 30,
+  "durationSec": 48,
+  "audioFile": "",
+  "enableSfx": true,
+  "handle": "@rakangaco",
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.2,
+      "badge": "JAM 02:00 PAGI",
+      "narration": "Bangun jam dua pagi cuma buat minum? Selamat, lu baru mulai rapat aneh.",
+      "palette": "dark",
+      "camera": "zoom_in",
+      "sfx": "boom",
+      "character": {
+        "pose": "panic_arms",
+        "expression": "shocked",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "clock",
+      "propLabel": "02:00",
+      "bubble": "HAUS DIKIT DOANG"
+    },
+    {
+      "id": 2,
+      "start": 4.2,
+      "end": 8.0,
+      "badge": "MISI SEDERHANA",
+      "narration": "Niatnya simpel: ke dapur, minum segelas, balik tidur.",
+      "palette": "cream",
+      "camera": "pan_right",
+      "sfx": "whoosh",
+      "character": {
+        "pose": "explain",
+        "expression": "tired",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "pillow",
+      "propLabel": "TIDUR LAGI"
+    },
+    {
+      "id": 3,
+      "start": 8.0,
+      "end": 12.2,
+      "badge": "OTAK ONFIRE",
+      "narration": "Baru tiga langkah, otak mendadak buka sidang pleno.",
+      "palette": "yellow",
+      "camera": "zoom_in",
+      "sfx": "pop",
+      "character": {
+        "pose": "think",
+        "expression": "confused",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "brain",
+      "bubble": "INGET GAK?"
+    },
+    {
+      "id": 4,
+      "start": 12.2,
+      "end": 16.6,
+      "badge": "MUSUH PERTAMA",
+      "narration": "Dia putar ulang momen memalukan pas salah panggil guru dulu.",
+      "palette": "red",
+      "camera": "shake",
+      "sfx": "boom",
+      "character": {
+        "pose": "facepalm",
+        "expression": "panic",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "warning",
+      "propLabel": "MALU 2018"
+    },
+    {
+      "id": 5,
+      "start": 16.6,
+      "end": 20.6,
+      "badge": "LORONG GELAP",
+      "narration": "Lorong dapur gelapnya berasa sepanjang jalan tol.",
+      "palette": "dark",
+      "camera": "zoom_out",
+      "sfx": "whoosh",
+      "character": {
+        "pose": "run",
+        "expression": "panic",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "door",
+      "propLabel": "DAPUR"
+    },
+    {
+      "id": 6,
+      "start": 20.6,
+      "end": 25.4,
+      "badge": "FIGURAN NYASAR",
+      "narration": "Di kulkas, muncul bayangan putih. Gua kira setan, ternyata ikut ngadem.",
+      "palette": "dark",
+      "camera": "zoom_in",
+      "sfx": "pop",
+      "character": {
+        "pose": "panic_arms",
+        "expression": "shocked",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "character2": {
+        "pose": "shrug",
+        "expression": "deadpan",
+        "hair": "bald_shine",
+        "accent": "#94A3B8",
+        "flip": true
+      },
+      "prop": "ghost",
+      "bubble": "GERAH, BANG"
+    },
+    {
+      "id": 7,
+      "start": 25.4,
+      "end": 29.8,
+      "badge": "NYAMUK JULID",
+      "narration": "Satu nyamuk berhenti depan hidung, natap penuh penghakiman.",
+      "palette": "mint",
+      "camera": "pan_left",
+      "sfx": "pop",
+      "character": {
+        "pose": "idle",
+        "expression": "deadpan",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "mosquito",
+      "propLabel": "NGIIIING"
+    },
+    {
+      "id": 8,
+      "start": 29.8,
+      "end": 34.2,
+      "badge": "SALAH AMBIL",
+      "narration": "Saking gugup, tangan malah nyeduh kopi sisa sore.",
+      "palette": "yellow",
+      "camera": "zoom_in",
+      "sfx": "ding",
+      "character": {
+        "pose": "point_right",
+        "expression": "smug",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "coffee",
+      "propLabel": "KOPI HITAM"
+    },
+    {
+      "id": 9,
+      "start": 34.2,
+      "end": 38.6,
+      "badge": "CEK HAPE",
+      "narration": "Iseng cek hape lima detik, baterai satu persen langsung nge-lag.",
+      "palette": "blue",
+      "camera": "zoom_in",
+      "sfx": "pop",
+      "character": {
+        "pose": "hold_phone",
+        "expression": "confused",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "battery_low",
+      "propLabel": "1%"
+    },
+    {
+      "id": 10,
+      "start": 38.6,
+      "end": 43.0,
+      "badge": "SUBUH TIBA",
+      "narration": "Sadar-sadar langit udah terang, lu bengong pegang gelas kosong.",
+      "palette": "cream",
+      "camera": "zoom_out",
+      "sfx": "whoosh",
+      "character": {
+        "pose": "fall_back",
+        "expression": "tired",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "lamp",
+      "propLabel": "05:00 PAGI"
+    },
+    {
+      "id": 11,
+      "start": 43.0,
+      "end": 48.0,
+      "badge": "GILIRAN LU",
+      "narration": "Intinya jangan percaya kalimat minum bentar. Tulis kejadian freak lu jam dua pagi!",
+      "palette": "yellow",
+      "camera": "zoom_in",
+      "sfx": "ding",
+      "character": {
+        "pose": "point_up",
+        "expression": "happy",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "question",
+      "bubble": "KOMEN DI BAWAH!"
+    }
+  ],
+  "words": []
+}
