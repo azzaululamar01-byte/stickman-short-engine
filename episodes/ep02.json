@@ -1,0 +1,852 @@
+{
+  "title": "Baterai 1% = Kiamat",
+  "episodeId": "ep02_baterai_satu_persen",
+  "fps": 30,
+  "durationSec": 48.18,
+  "audioFile": "audio/eps02 (1)_clean.mp3",
+  "enableSfx": true,
+  "handle": "@rakangaco",
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.16,
+      "badge": "KIAMAT KECIL",
+      "narration": "Hape gua sisa satu persen, otak gua langsung teriak, kiamat!",
+      "palette": "dark",
+      "camera": "zoom_in",
+      "sfx": "boom",
+      "character": {
+        "pose": "panic_arms",
+        "expression": "shocked",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "battery_low",
+      "propLabel": "1%",
+      "bubble": "KIAMAT!"
+    },
+    {
+      "id": 2,
+      "start": 5.16,
+      "end": 7.94,
+      "badge": "NIAT SUCI",
+      "narration": "Padahal gua cuma mau ngecas lima menit sebelum tidur.",
+      "palette": "cream",
+      "camera": "static",
+      "sfx": "pop",
+      "character": {
+        "pose": "hold_phone",
+        "expression": "tired",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "pillow",
+      "propLabel": "5 MENIT",
+      "bubble": "Bentar doang"
+    },
+    {
+      "id": 3,
+      "start": 7.94,
+      "end": 12.64,
+      "badge": "OTAK BERSUARA",
+      "narration": "Kata otak gua, kalau hape mati, alarm lu ikut almarhum.",
+      "palette": "blue",
+      "camera": "pan_right",
+      "sfx": "whoosh",
+      "character": {
+        "pose": "think",
+        "expression": "confused",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "character2": {
+        "pose": "explain",
+        "expression": "smug",
+        "hair": "spiky",
+        "accent": "#F97316",
+        "flip": true
+      },
+      "prop": "brain",
+      "propLabel": "OTAK",
+      "bubble": "RIP alarm"
+    },
+    {
+      "id": 4,
+      "start": 12.64,
+      "end": 16.02,
+      "badge": "KESIANGAN PARAH",
+      "narration": "Lu bakal bangun jam dua belas, pas bos udah ngamuk.",
+      "palette": "red",
+      "camera": "zoom_in",
+      "sfx": "boom",
+      "character": {
+        "pose": "fall_back",
+        "expression": "panic",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "character2": {
+        "pose": "point_right",
+        "expression": "angry",
+        "hair": "bald_shine",
+        "accent": "#DC2626",
+        "flip": true
+      },
+      "prop": "clock",
+      "propLabel": "12:00",
+      "bubble": "RAKAAA!"
+    },
+    {
+      "id": 5,
+      "start": 16.02,
+      "end": 19.7,
+      "badge": "JATUH MISKIN",
+      "narration": "Dipecat, duit abis, terus lu jual hape buat makan mi.",
+      "palette": "yellow",
+      "camera": "pan_left",
+      "sfx": "whoosh",
+      "character": {
+        "pose": "facepalm",
+        "expression": "tired",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "money",
+      "propLabel": "Rp0",
+      "bubble": "Mi lagi..."
+    },
+    {
+      "id": 6,
+      "start": 19.7,
+      "end": 22.74,
+      "badge": "MASA DEPAN",
+      "narration": "Tanpa hape, lu gak bisa lamar kerja lagi, Raka!",
+      "palette": "dark",
+      "camera": "zoom_in",
+      "sfx": "pop",
+      "character": {
+        "pose": "shrug",
+        "expression": "panic",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "character2": {
+        "pose": "point_up",
+        "expression": "shocked",
+        "hair": "spiky",
+        "accent": "#F97316",
+        "flip": true
+      },
+      "prop": "laptop",
+      "propLabel": "DITOLAK",
+      "bubble": "TAMAT LU"
+    },
+    {
+      "id": 7,
+      "start": 22.74,
+      "end": 25.46,
+      "badge": "KARIER BARU",
+      "narration": "Akhirnya lu jadi pawang nyamuk di pos ronda.",
+      "palette": "mint",
+      "camera": "zoom_out",
+      "sfx": "ding",
+      "character": {
+        "pose": "explain",
+        "expression": "deadpan",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "mosquito",
+      "propLabel": "ANAK BUAH",
+      "bubble": "Baris!"
+    },
+    {
+      "id": 8,
+      "start": 25.46,
+      "end": 28.84,
+      "badge": "GAGAL TOTAL",
+      "narration": "Nyamuknya aja gak nurut, lu malah diangkat jadi menu tetap.",
+      "palette": "cream",
+      "camera": "pan_right",
+      "sfx": "pop",
+      "character": {
+        "pose": "run",
+        "expression": "angry",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "mosquito",
+      "propLabel": "PRASMANAN",
+      "bubble": "WOI!"
+    },
+    {
+      "id": 9,
+      "start": 28.84,
+      "end": 34.42,
+      "badge": "MODE DARURAT",
+      "narration": "Gua lompat nyari casan, gelap-gelapan, kelingking nabrak kaki kasur!",
+      "palette": "red",
+      "camera": "shake",
+      "sfx": "boom",
+      "character": {
+        "pose": "fall_back",
+        "expression": "shocked",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "warning",
+      "propLabel": "NABRAK",
+      "bubble": "ADUH!"
+    },
+    {
+      "id": 10,
+      "start": 34.42,
+      "end": 37.7,
+      "badge": "AMAN DONG",
+      "narration": "Begitu nyolok, gua lega, terus tidur sambil senyum.",
+      "palette": "blue",
+      "camera": "zoom_out",
+      "sfx": "ding",
+      "character": {
+        "pose": "idle",
+        "expression": "happy",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "pillow",
+      "propLabel": "ZZZ",
+      "bubble": "Selamat..."
+    },
+    {
+      "id": 11,
+      "start": 37.7,
+      "end": 43.28,
+      "badge": "PLOT TWIST",
+      "narration": "Paginya hape mati total, ternyata kepala casannya gak gua colok ke tembok.",
+      "palette": "yellow",
+      "camera": "zoom_in",
+      "sfx": "boom",
+      "character": {
+        "pose": "hold_phone",
+        "expression": "deadpan",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "battery_low",
+      "propLabel": "0%",
+      "bubble": "Lah?"
+    },
+    {
+      "id": 12,
+      "start": 43.28,
+      "end": 47.88,
+      "badge": "GILIRAN LU",
+      "narration": "Untungnya hari Minggu. Skenario paling lebay otak lu apa? Tulis di komen!",
+      "palette": "mint",
+      "camera": "static",
+      "sfx": "ding",
+      "character": {
+        "pose": "point_right",
+        "expression": "smug",
+        "hair": "tuft",
+        "accent": "#0EA5E9"
+      },
+      "prop": "question",
+      "propLabel": "KOMEN",
+      "bubble": "Ngaku lu!"
+    }
+  ],
+  "words": [
+    {
+      "word": "Hape",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "gue",
+      "start": 0.26,
+      "end": 0.46
+    },
+    {
+      "word": "sisa",
+      "start": 0.46,
+      "end": 0.72
+    },
+    {
+      "word": "1",
+      "start": 0.72,
+      "end": 0.98
+    },
+    {
+      "word": "%",
+      "start": 0.98,
+      "end": 1.4
+    },
+    {
+      "word": "Otak",
+      "start": 2.0,
+      "end": 2.28
+    },
+    {
+      "word": "gue",
+      "start": 2.28,
+      "end": 2.46
+    },
+    {
+      "word": "langsung",
+      "start": 2.46,
+      "end": 2.7
+    },
+    {
+      "word": "teriak",
+      "start": 2.7,
+      "end": 3.1
+    },
+    {
+      "word": "Kiamat!",
+      "start": 3.1,
+      "end": 4.04
+    },
+    {
+      "word": "Hehehe,",
+      "start": 4.52,
+      "end": 5.02
+    },
+    {
+      "word": "padahal",
+      "start": 5.16,
+      "end": 5.76
+    },
+    {
+      "word": "gue",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "word": "cuma",
+      "start": 5.92,
+      "end": 6.1
+    },
+    {
+      "word": "mau",
+      "start": 6.1,
+      "end": 6.28
+    },
+    {
+      "word": "ngecas",
+      "start": 6.28,
+      "end": 6.54
+    },
+    {
+      "word": "5",
+      "start": 6.54,
+      "end": 6.78
+    },
+    {
+      "word": "menit",
+      "start": 6.78,
+      "end": 7.16
+    },
+    {
+      "word": "sebelum",
+      "start": 7.16,
+      "end": 7.44
+    },
+    {
+      "word": "tidur",
+      "start": 7.44,
+      "end": 7.94
+    },
+    {
+      "word": "Kata",
+      "start": 7.94,
+      "end": 8.52
+    },
+    {
+      "word": "otak",
+      "start": 8.52,
+      "end": 8.76
+    },
+    {
+      "word": "gue,",
+      "start": 8.76,
+      "end": 9.08
+    },
+    {
+      "word": "kalau",
+      "start": 9.48,
+      "end": 9.68
+    },
+    {
+      "word": "hape",
+      "start": 9.68,
+      "end": 9.94
+    },
+    {
+      "word": "mati,",
+      "start": 9.94,
+      "end": 10.44
+    },
+    {
+      "word": "alarem",
+      "start": 10.66,
+      "end": 10.96
+    },
+    {
+      "word": "lu",
+      "start": 10.96,
+      "end": 11.16
+    },
+    {
+      "word": "ikut",
+      "start": 11.16,
+      "end": 11.4
+    },
+    {
+      "word": "almarhum",
+      "start": 11.4,
+      "end": 12.02
+    },
+    {
+      "word": "Lu",
+      "start": 12.64,
+      "end": 13.16
+    },
+    {
+      "word": "bakal",
+      "start": 13.16,
+      "end": 13.44
+    },
+    {
+      "word": "bangun",
+      "start": 13.44,
+      "end": 13.74
+    },
+    {
+      "word": "jam",
+      "start": 13.74,
+      "end": 13.9
+    },
+    {
+      "word": "12",
+      "start": 13.9,
+      "end": 14.34
+    },
+    {
+      "word": "pas",
+      "start": 14.34,
+      "end": 14.88
+    },
+    {
+      "word": "bos",
+      "start": 14.88,
+      "end": 15.14
+    },
+    {
+      "word": "udah",
+      "start": 15.14,
+      "end": 15.4
+    },
+    {
+      "word": "ngamuk",
+      "start": 15.4,
+      "end": 16.02
+    },
+    {
+      "word": "Dipecat,",
+      "start": 16.02,
+      "end": 16.9
+    },
+    {
+      "word": "duit",
+      "start": 17.22,
+      "end": 17.36
+    },
+    {
+      "word": "abis,",
+      "start": 17.36,
+      "end": 17.92
+    },
+    {
+      "word": "terus",
+      "start": 18.12,
+      "end": 18.28
+    },
+    {
+      "word": "lu",
+      "start": 18.28,
+      "end": 18.46
+    },
+    {
+      "word": "jual",
+      "start": 18.46,
+      "end": 18.64
+    },
+    {
+      "word": "hape",
+      "start": 18.64,
+      "end": 19.04
+    },
+    {
+      "word": "buat",
+      "start": 19.04,
+      "end": 19.2
+    },
+    {
+      "word": "makan",
+      "start": 19.2,
+      "end": 19.44
+    },
+    {
+      "word": "mi",
+      "start": 19.44,
+      "end": 19.7
+    },
+    {
+      "word": "Tanpa",
+      "start": 19.7,
+      "end": 20.32
+    },
+    {
+      "word": "hape,",
+      "start": 20.32,
+      "end": 20.78
+    },
+    {
+      "word": "lu",
+      "start": 21.04,
+      "end": 21.18
+    },
+    {
+      "word": "gak",
+      "start": 21.18,
+      "end": 21.3
+    },
+    {
+      "word": "bisa",
+      "start": 21.3,
+      "end": 21.48
+    },
+    {
+      "word": "lama",
+      "start": 21.48,
+      "end": 21.68
+    },
+    {
+      "word": "kerja",
+      "start": 21.68,
+      "end": 22.06
+    },
+    {
+      "word": "lagi",
+      "start": 22.06,
+      "end": 22.4
+    },
+    {
+      "word": "raka",
+      "start": 22.4,
+      "end": 22.74
+    },
+    {
+      "word": "Akhirnya,",
+      "start": 22.74,
+      "end": 23.76
+    },
+    {
+      "word": "lu",
+      "start": 23.92,
+      "end": 24.0
+    },
+    {
+      "word": "jadi",
+      "start": 24.0,
+      "end": 24.14
+    },
+    {
+      "word": "pawang",
+      "start": 24.14,
+      "end": 24.48
+    },
+    {
+      "word": "nyamuk",
+      "start": 24.48,
+      "end": 24.88
+    },
+    {
+      "word": "di",
+      "start": 24.88,
+      "end": 25.0
+    },
+    {
+      "word": "pos",
+      "start": 25.0,
+      "end": 25.12
+    },
+    {
+      "word": "ronda",
+      "start": 25.12,
+      "end": 25.46
+    },
+    {
+      "word": "Nyamuknya",
+      "start": 25.46,
+      "end": 26.22
+    },
+    {
+      "word": "aja",
+      "start": 26.22,
+      "end": 26.38
+    },
+    {
+      "word": "gak",
+      "start": 26.38,
+      "end": 26.52
+    },
+    {
+      "word": "nurut,",
+      "start": 26.52,
+      "end": 26.98
+    },
+    {
+      "word": "lu",
+      "start": 27.2,
+      "end": 27.36
+    },
+    {
+      "word": "malah",
+      "start": 27.36,
+      "end": 27.56
+    },
+    {
+      "word": "diangkat",
+      "start": 27.56,
+      "end": 28.08
+    },
+    {
+      "word": "jadi",
+      "start": 28.08,
+      "end": 28.28
+    },
+    {
+      "word": "menutetap",
+      "start": 28.28,
+      "end": 28.84
+    },
+    {
+      "word": "Gue",
+      "start": 28.84,
+      "end": 29.36
+    },
+    {
+      "word": "lompat",
+      "start": 29.36,
+      "end": 29.9
+    },
+    {
+      "word": "nyari",
+      "start": 29.9,
+      "end": 30.08
+    },
+    {
+      "word": "casan,",
+      "start": 30.08,
+      "end": 30.56
+    },
+    {
+      "word": "gelap",
+      "start": 30.82,
+      "end": 31.06
+    },
+    {
+      "word": "-gelapan,",
+      "start": 31.06,
+      "end": 31.52
+    },
+    {
+      "word": "kelingking",
+      "start": 31.86,
+      "end": 32.28
+    },
+    {
+      "word": "na",
+      "start": 32.28,
+      "end": 32.42
+    },
+    {
+      "word": "berakakikasur",
+      "start": 32.42,
+      "end": 33.32
+    },
+    {
+      "word": "Uf,",
+      "start": 33.32,
+      "end": 34.16
+    },
+    {
+      "word": "begitu",
+      "start": 34.42,
+      "end": 34.62
+    },
+    {
+      "word": "nyolok,",
+      "start": 34.62,
+      "end": 35.18
+    },
+    {
+      "word": "gue",
+      "start": 35.3,
+      "end": 35.52
+    },
+    {
+      "word": "lega,",
+      "start": 35.52,
+      "end": 36.1
+    },
+    {
+      "word": "terus",
+      "start": 36.26,
+      "end": 36.46
+    },
+    {
+      "word": "tidur",
+      "start": 36.46,
+      "end": 36.94
+    },
+    {
+      "word": "sambil",
+      "start": 36.94,
+      "end": 37.24
+    },
+    {
+      "word": "senyum",
+      "start": 37.24,
+      "end": 37.7
+    },
+    {
+      "word": "Paginya,",
+      "start": 37.7,
+      "end": 38.48
+    },
+    {
+      "word": "hape",
+      "start": 38.72,
+      "end": 39.0
+    },
+    {
+      "word": "mati",
+      "start": 39.0,
+      "end": 39.28
+    },
+    {
+      "word": "total",
+      "start": 39.28,
+      "end": 39.7
+    },
+    {
+      "word": "Ternyata",
+      "start": 39.7,
+      "end": 40.46
+    },
+    {
+      "word": "kepala",
+      "start": 40.46,
+      "end": 40.74
+    },
+    {
+      "word": "casannya",
+      "start": 40.74,
+      "end": 41.18
+    },
+    {
+      "word": "gak",
+      "start": 41.18,
+      "end": 41.34
+    },
+    {
+      "word": "gue",
+      "start": 41.34,
+      "end": 41.5
+    },
+    {
+      "word": "colok",
+      "start": 41.5,
+      "end": 41.78
+    },
+    {
+      "word": "ke",
+      "start": 41.78,
+      "end": 41.86
+    },
+    {
+      "word": "tembok",
+      "start": 41.86,
+      "end": 42.3
+    },
+    {
+      "word": "Hehehe,",
+      "start": 42.3,
+      "end": 43.08
+    },
+    {
+      "word": "untungnya",
+      "start": 43.28,
+      "end": 43.82
+    },
+    {
+      "word": "hari",
+      "start": 43.82,
+      "end": 44.0
+    },
+    {
+      "word": "minggu",
+      "start": 44.0,
+      "end": 44.72
+    },
+    {
+      "word": "Sekenario",
+      "start": 44.72,
+      "end": 45.38
+    },
+    {
+      "word": "paling",
+      "start": 45.38,
+      "end": 45.6
+    },
+    {
+      "word": "lebay",
+      "start": 45.6,
+      "end": 45.96
+    },
+    {
+      "word": "otak",
+      "start": 45.96,
+      "end": 46.24
+    },
+    {
+      "word": "lu",
+      "start": 46.24,
+      "end": 46.36
+    },
+    {
+      "word": "apa?",
+      "start": 46.36,
+      "end": 46.56
+    },
+    {
+      "word": "Tulis",
+      "start": 46.94,
+      "end": 47.16
+    },
+    {
+      "word": "di",
+      "start": 47.16,
+      "end": 47.26
+    },
+    {
+      "word": "komen",
+      "start": 47.26,
+      "end": 47.46
+    }
+  ]
+}
